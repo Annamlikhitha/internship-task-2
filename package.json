@@ -1,0 +1,24 @@
+{
+  "name": "internship-task-2",
+  "version": "1.0.0",
+  "description": "Internship Task 2 – Nunjucks + Vite",
+  "type": "module",
+  
+  "scripts": {
+    "render": "node build-nunjucks.js",
+  "dev": "npm run render && vite preview",
+  "build": "npm run render && vite build"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
+
+
